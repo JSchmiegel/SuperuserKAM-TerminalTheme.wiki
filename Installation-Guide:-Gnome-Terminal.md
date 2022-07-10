@@ -1,6 +1,6 @@
 *NOTE: I know that this option is not convenient. Unfortunately, I have not found a way to add the colors or a corresponding profile in the Gnome terminal with a configuration file. If you have any better idea, I am open for any suggestion.*
 
-![Screenshot of the Settings in Gnome Terminal](../assets/GnomeTerminal.png)
+![Screenshot of the Settings in Gnome Terminal](https://github.com/JSchmiegel/ColorSchemeSuperuserKAM/blob/main/assets/GnomeTerminal.png)
 
 1. Open the 'Preferences' menu
 3. Add a profile
