@@ -1,4 +1,4 @@
-![Screenshot of the Settings in iTerm](../assets/iTermTerminal.png)
+![Screenshot of the Settings in iTerm](https://github.com/JSchmiegel/SuperuserKAM-TerminalTheme/blob/main/assets/iTermTerminal.png)
 
 1. Download the `KAMSuperuser.itermcolors` file from the repository
 2. Open the preference menu
