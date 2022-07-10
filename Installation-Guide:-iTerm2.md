@@ -1,3 +1,5 @@
+![Screenshot of the Settings in iTerm](../assets/iTermTerminal.png)
+
 1. Download the `KAMSuperuser.itermcolors` file from the repository
 2. Open the preference menu
 3. Go to your profile
