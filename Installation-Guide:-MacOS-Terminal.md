@@ -1,4 +1,4 @@
-![Screenshot of the Settings in Mac Terminal](../assets/MacTerminal.png)
+![Screenshot of the Settings in Mac Terminal](https://github.com/JSchmiegel/SuperuserKAM-TerminalTheme/blob/main/assets/MacTerminal.png)
 
 
 1. Download the `KAMSuperuser.terminal` file from the repository
